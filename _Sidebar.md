@@ -2,7 +2,7 @@
 
 # 🏝 그라운드 룰
 
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/그라운드-룰">그라운드 룰</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/⏰-그라운드-룰">그라운드 룰</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/git-컨벤션">git 컨벤션</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/코드-컨벤션">코드 컨벤션</a></p>
 
