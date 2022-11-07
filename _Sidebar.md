@@ -1,4 +1,4 @@
-# Wabinar
+# <a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/Home">Wabinar</a>
 
 # 🏝 그라운드 룰
 
