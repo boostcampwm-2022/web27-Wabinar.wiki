@@ -1,6 +1,6 @@
 # Wabinar
 
-# 🤷🏻‍♂️ 팀
+# 🤷🏻‍♂️ 왭^^
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/Home">Home</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/팀원-소개">팀원 소개</a></p>
