@@ -19,61 +19,61 @@
 <details>
 <summary>WEEK 01</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 <details>
 <summary>WEEK 02</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 <details>
 <summary>WEEK 03</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 <details>
 <summary>WEEK 01</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 <details>
 <summary>WEEK 01</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 <details>
 <summary>WEEK 01</summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-01">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-02">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-03">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-04">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-05">DAY 05</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day1">DAY 01</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day2">DAY 02</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day3">DAY 03</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day4">DAY 04</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day5">DAY 05</a></li>
 </ul>
 </details>
 
