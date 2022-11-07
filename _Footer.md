@@ -1,0 +1,1 @@
+[기획](https://github.com/boostcampwm-2022/web27-Wabinar.wiki.git)
