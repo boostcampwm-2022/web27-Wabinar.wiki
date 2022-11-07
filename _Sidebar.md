@@ -1,11 +1,10 @@
 # Wabinar
 
 # 🏝 그라운드 룰
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/그라운드-룰">그라운드 룰</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/git-컨벤션">git 컨벤션</a><</li>
-<li>코드 컨벤션</li>
-</ul>
+
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/그라운드-룰">그라운드 룰</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/git-컨벤션">git 컨벤션</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/코드-컨벤션">코드 컨벤션</a></p>
 
 # 💻 프로젝트
 - 기획서
