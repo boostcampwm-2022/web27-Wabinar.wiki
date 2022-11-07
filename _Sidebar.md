@@ -3,7 +3,7 @@
 # 🤷🏻‍♂️ 왭^^
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/Home">Home</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/팀-소개">팀 소개</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/팀-소개]()](https://github.com/boostcampwm-2022/web27-Wabinar/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C)">팀 소개</a></p>
 
 
 
