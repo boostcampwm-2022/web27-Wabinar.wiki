@@ -1,4 +1,4 @@
-# <img src="https://user-images.githubusercontent.com/65100540/200522453-e04d3739-ebff-472e-8a6f-f375747cf5be.png" height="30">
+# <a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/Home"><img src="https://user-images.githubusercontent.com/65100540/200522453-e04d3739-ebff-472e-8a6f-f375747cf5be.png" height="30"></a>
 
 # 🤷🏻‍♂️ 왭^^
 
