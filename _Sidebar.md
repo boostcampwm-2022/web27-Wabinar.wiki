@@ -10,6 +10,7 @@
 # 🏝 그라운드 룰
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/⏰-그라운드-룰">그라운드 룰</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/슈퍼-패스">슈퍼 패스</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/깃허브-컨벤션">깃허브 컨벤션</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/코드-컨벤션">코드 컨벤션</a></p>
 
