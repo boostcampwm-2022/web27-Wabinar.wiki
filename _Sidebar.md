@@ -1,4 +1,4 @@
-# <img src="https://user-images.githubusercontent.com/65100540/200522453-e04d3739-ebff-472e-8a6f-f375747cf5be.png" height="30"> Wabinar
+# <img src="https://user-images.githubusercontent.com/65100540/200522453-e04d3739-ebff-472e-8a6f-f375747cf5be.png" height="30">
 
 # 🤷🏻‍♂️ 왭^^
 
