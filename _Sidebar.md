@@ -6,7 +6,7 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/Wabinar-57f67053ef2c48ababd1da317c63e7a7">왭^^ 노션</a></p>
 <p><a href="https://docs.google.com/spreadsheets/d/19dHkYY7b0Jxg6Be9ws7U-MeeRH5Jqo9dAwep0l2DUVE/edit#gid=0">우선순위 큡^^</a></p>
-
+<p><a href="https://saber-ash-4ab.notion.site/aa73311382954be1ae432a7b24ae3cdd">갤러리</a></p>
 
 # 🏝 그라운드 룰
 
