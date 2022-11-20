@@ -21,6 +21,7 @@
 <p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf">백로그</a></p>
 <p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/vvabinar?node-id=0%3A1">프로토타입</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택">기술 스택</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215">API 문서</a></p>
 
 # 📚 회의록
 
