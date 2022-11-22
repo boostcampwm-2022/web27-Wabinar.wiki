@@ -30,7 +30,7 @@
 원희: 방해는 아니지만 구현하다보니 해야할 일이 더 생긴거 같은데 할지 말지는 오늘 얘기해볼 예정
 
 - https: nginx로 http에서 redirect 가능하긴 함
-- stun/turn 서버: 직접 구성 가능하긴 한데 우선순위는 낮음 [[coturn](https://github.com/coturn/coturn)](https://github.com/coturn/coturn)
+- stun/turn 서버: 직접 구성 가능하긴 한데 우선순위는 낮음 [coturn](https://github.com/coturn/coturn)
 
 세영, 도훈:
 
