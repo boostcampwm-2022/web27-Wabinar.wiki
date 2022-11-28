@@ -23,8 +23,6 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택">기술 스택</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215">API 문서</a></p>
 
-# 📚 회의록
-
 # 🏫 멘토링
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-멘토링">WEEK 01</a></p>
@@ -68,7 +66,7 @@
 </ul>
 </details>
 <details>
-<summary>WEEK 01</summary>
+<summary>WEEK 04</summary>
 <ul>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day1">DAY 01</a></li>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day2">DAY 02</a></li>
@@ -78,7 +76,7 @@
 </ul>
 </details>
 <details>
-<summary>WEEK 01</summary>
+<summary>WEEK 05</summary>
 <ul>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day1">DAY 01</a></li>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day2">DAY 02</a></li>
@@ -88,7 +86,7 @@
 </ul>
 </details>
 <details>
-<summary>WEEK 01</summary>
+<summary>WEEK 06</summary>
 <ul>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day1">DAY 01</a></li>
 <li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day2">DAY 02</a></li>
