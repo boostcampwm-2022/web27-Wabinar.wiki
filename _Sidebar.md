@@ -100,7 +100,7 @@
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-스프린트">WEEK 02</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-스프린트">WEEK 03</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 04</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-스프린트">WEEK 04</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 06</a></p>
 
