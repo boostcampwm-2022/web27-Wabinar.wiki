@@ -11,17 +11,17 @@
 # 💻 프로젝트
 
 <p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014" target="_blank">기획서</a></p>
-<p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf" target="_blank">백로그</a></p>
 <p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/vvabinar?node-id=0%3A1" target="_blank">프로토타입</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf" target="_blank">백로그</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택" target="_blank">기술 스택</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215" target="_blank">API 문서</a></p>
 
 # 🏝 그라운드 룰
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/⏰-그라운드-룰">그라운드 룰</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/슈퍼-패스">슈퍼 패스</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/깃허브-컨벤션">깃허브 컨벤션</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/코드-컨벤션">코드 컨벤션</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/슈퍼-패스">슈퍼 패스</a></p>
 
 # ✏️ 기술 왭로그
 
