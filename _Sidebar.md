@@ -17,11 +17,11 @@
 
 # 💻 프로젝트
 
-<p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014">기획서</a></p>
-<p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf">백로그</a></p>
-<p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/vvabinar?node-id=0%3A1">프로토타입</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택">기술 스택</a></p>
-<p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215">API 문서</a></p>
+<p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014" target="_blank">기획서</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf" target="_blank">백로그</a></p>
+<p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/vvabinar?node-id=0%3A1" target="_blank">프로토타입</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택" target="_blank">기술 스택</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215" target="_blank">API 문서</a></p>
 
 # 🏫 멘토링
 
@@ -106,9 +106,9 @@
 
 # 🌻 데모 발표
 
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데모발표">WEEK 02</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데모발표">WEEK 03</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데모발표">WEEK 04</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/W2-fa0d8af4a67c46d08f0403867832ff00" target="_blank">WEEK 02</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/W3-e0c469f35e2a4c90894404f109911294" target="_blank">WEEK 03</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/W4-c533bf090a454409a7218f6506e3b1d4" target="_blank">WEEK 04</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데모발표">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데모발표">WEEK 06</a></p>
 
