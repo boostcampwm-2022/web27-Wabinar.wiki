@@ -27,13 +27,13 @@
 
 <p><a href="https://saber-ash-4ab.notion.site/a095a4e1e3f844739b327d1a99d0b5d6">기술 왭로그</a></p>
 
-# 👟 스프린트
+# 👟 스프린트 계획 회의
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-스프린트">WEEK 02</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-스프린트">WEEK 03</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-스프린트">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 05</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 06</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-스프린트">WEEK 05</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-스프린트">WEEK 06</a></p>
 
 # 🕵🏻 데모 발표
 
