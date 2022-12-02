@@ -35,7 +35,7 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">WEEK 06</a></p>
 
-# 🌻 데모 발표
+# 🕵🏻 데모 발표
 
 <p><a href="https://saber-ash-4ab.notion.site/W2-fa0d8af4a67c46d08f0403867832ff00" target="_blank">WEEK 02</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/W3-e0c469f35e2a4c90894404f109911294" target="_blank">WEEK 03</a></p>
@@ -43,7 +43,7 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데모발표">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데모발표">WEEK 06</a></p>
 
-# 👥 피어 세션
+# 👬 피어 세션
 
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-피어세션">WEEK 02</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-피어세션">WEEK 03</a></p>
