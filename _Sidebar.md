@@ -14,7 +14,7 @@
 <p><a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/vvabinar?node-id=0%3A1" target="_blank">프로토타입</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf" target="_blank">백로그</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/기술-스택" target="_blank">기술 스택</a></p>
-<p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215" target="_blank">API 문서</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/API-Docs-5b37b323ea92426ab4af2ef07fd0a215" target="_blank">API 명세</a></p>
 
 # 🏝 그라운드 룰
 
@@ -23,9 +23,13 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/코드-컨벤션">코드 컨벤션</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/슈퍼-패스">슈퍼 패스</a></p>
 
-# ✏️ 기술 왭로그
+
+
+# 📝 왭 기록
 
 <p><a href="https://saber-ash-4ab.notion.site/a095a4e1e3f844739b327d1a99d0b5d6">기술 왭로그</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/59db367598db4025a7826db26082da1b">데일리 스크럼</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/e0bd6be7e539408898fa9b2cebbf488a">데일리 회고</a></p>
 
 # 👟 스프린트 계획 회의
 
@@ -43,86 +47,6 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데모발표">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데모발표">WEEK 06</a></p>
 
-# 👬 피어 세션
-
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-피어세션">WEEK 02</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-피어세션">WEEK 03</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-피어세션">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-피어세션">WEEK 05</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-피어세션">WEEK 06</a></p>
-
-# 🏫 멘토링
-
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-멘토링">WEEK 01</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-멘토링">WEEK 02</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-멘토링">WEEK 03</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-멘토링">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-멘토링">WEEK 05</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-멘토링">WEEK 06</a></p>
-
-
-# 📅 데일리 스크럼
-<details>
-<summary>WEEK 01</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day4">DAY 04</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-데일리-스크럼-Day5">DAY 05</a></li>
-</ul>
-</details>
-<details>
-<summary>WEEK 02</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-데일리-스크럼-Day4">DAY 04</a></li>
-</ul>
-</details>
-<details>
-<summary>WEEK 03</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-데일리-스크럼-Day4">DAY 04</a></li>
-</ul>
-</details>
-<details>
-<summary>WEEK 04</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-데일리-스크럼-Day4">DAY 04</a></li>
-</ul>
-</details>
-<details>
-<summary>WEEK 05</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데일리-스크럼-Day4">DAY 04</a></li>
-</ul>
-</details>
-<details>
-<summary>WEEK 06</summary>
-<ul>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day1">DAY 01</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day2">DAY 02</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day3">DAY 03</a></li>
-<li><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데일리-스크럼-Day4">DAY 04</a></li>
-</ul>
-</details>
-
-
-# 📃 데일리 회고
-
-<p><a href="https://saber-ash-4ab.notion.site/e0bd6be7e539408898fa9b2cebbf488a">데일리 회고</a></p>
-
 
 # 🗒 주간 회고
 
@@ -132,3 +56,22 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-회고">WEEK 04</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-회고">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-회고">WEEK 06</a></p>
+
+
+# 👬 피어 세션
+
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-피어세션">WEEK 02</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-피어세션">WEEK 03</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-피어세션">WEEK 04</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-피어세션">WEEK 05</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-피어세션">WEEK 06</a></p>
+
+
+# 🏫 멘토링
+
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/1주차-멘토링">WEEK 01</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-멘토링">WEEK 02</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-멘토링">WEEK 03</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-멘토링">WEEK 04</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-멘토링">WEEK 05</a></p>
+<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-멘토링">WEEK 06</a></p>
