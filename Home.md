@@ -19,9 +19,11 @@
   <a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014&t=eSUFpSn0pU3tpyjQ-0">기획서</a>
 </p>
 
-<hr>
+<div align=center>
+    <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2022%2Fweb27-Wabinar&count_bg=%231264A3&title_bg=%23323845&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
+</div>
 
-<br>
+<hr>
 
 <h2>프로젝트 소개</h2>
 
@@ -39,69 +41,213 @@
 
 **Wabinar** 는 비대면 회의 환경에 기록이라는 요소를 넣음으로써 더 좋은 회의를 진행할 수 있을 것으로 기대해요.
 
-<br>
+<hr>
 
+## 주요 기능
+
+#### 🤗 실시간으로 회의록 공동 편집하기
+
+- 회의록을 생성할 수 있어요.
+- 워크스페이스 멤버들과 실시간으로 회의록을 함께 작성할 수 있어요.
+
+#### 🤗 화상회의하기
+
+- 멀리 떨어져 있어도 얼굴을 마주보며 회의할 수 있어요.
+- 워크스페이스마다 화상 회의 공간이 하나씩 주어져요.
+
+#### 🤗 함께 회의하고 싶은 사람들과 워크스페이스 만들기
+
+- 워크스페이스를 생성할 수 있어요.
+- 각 워크스페이스의 고유 입장 코드로 워크스페이스에 참여할 수 있어요.
+- 워크스페이스에서 나가고 싶다면 탈퇴할 수 있어요.
+
+###
+
+<hr>
 
 ## 데모 영상
 
-(추후 업데이트)
+<hr>
 
-## 기능
+## 목표
 
-(추후 업데이트)
+#### 🚩 목표1
 
-## 기술 스택 (큐 아님)
+#### 🚩 목표2
 
-<div style="margin: 1em auto; text-align: center;">
-  <p>Common</p>
-  <img src="https://img.shields.io/badge/WebRTC-333333?logo=webrtc">
-  <img src="https://img.shields.io/badge/Socket.io-010101?logo=Socket.io">
-  <img src="https://img.shields.io/badge/Jest-341f0e?logo=jest&logoColor=FF0000&">
-  <img src="https://img.shields.io/badge/Prettier-F7B93E?logo=prettier&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?logo=Eslint">
-  <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/.ENV-ECD53F?logo=.ENV&logoColor=ffffff">
-</div>
+#### 🚩 목표3
 
-<div style="margin: 1em auto; text-align: center;">
-  <p>FE</p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=Vite&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=React&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/Sass-CC6699?logo=Sass&logoColor=ffffff">
-</div>
+<hr>
 
-<div style="margin: 1em auto; text-align: center;">
-  <p>BE</p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/Node.js-114411?logo=node.js">
-  <img src="https://img.shields.io/badge/Express-17202C?logo=Express">
-  <img src="https://img.shields.io/badge/MongoDB-114411?logo=mongodb">
-  <img src="https://img.shields.io/badge/Mongoose-114411?logo=mongodb">
-</div>
+## 기술 왭로그
 
-<div style="margin: 1em auto; text-align: center;">
-  <p>CI/CD</p>
-  <img src="https://img.shields.io/badge/GitHub Actions-000000?logo=github-actions">
-</div>
+<table>
+    <thead>
+        <tr>
+            <th>왭로그</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/Compound-Pattern-69bacacc37db4556bcc20ed6d402b2c8">
+                    🧩 Compound Pattern을 활용한 모달 리팩토링    
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/vite-dotenv-92787c3ad82c464d974071170a39368d">
+                    🗑 vite와 dotenv를 같이 쓰지 못한 이유   
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/CI-ded8933054074637bfd29a3e16c953bc">🏏 CI가 통과했는데도 메인 브랜치에서 빌드가 실패한 이유</a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/pm2-serve-8caaf867461f47beadfb985a634448d5">
+                    🐖 pm2 serve 실행시 로그 때문에 권한 오류가 났던 이슈
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/nginx-371713a17f8949cc8c2ad0c9bc2ae906">
+                    👒 nginx 도입 배경과 적용
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/CRDT-a7e71a3db5bb414c9735dc50dbbc6d27">
+                    🧐 CRDT... 널 알고 싶어 - CRDT 적용기 (1)  
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/CRDT-58820c6b2d2140e3b4348badbff489f2">
+                    ✨ CRDT. 너 왜비나랑 만나볼래? - CRDT 적용기 (2)    
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/WebRTC-a9fc35c3160f4939874bc0d710f4e98e">
+                    📡 WebRTC 기본 개념 정리   
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/onKeyDown-feat-894317ba0fe04df5bed088e25fd8f569">
+                    🪡 한글 onKeyDown 이벤트 처리하기 (feat. 질문 블럭)  
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://saber-ash-4ab.notion.site/Component-memoization-feat-context-a4a73e27d15343e6b518a77c0c9d92b3">
+                    😵 네?? Component를 memoization해도 리렌더링이 발생한다구요..?? 💦 (feat. context)    
+                </a>
+            </td>
+        </tr>
+        <!-- <tr>
+            <td>
+                <a href="">
+                    ss    
+                </a>
+            </td>
+        </tr> -->
+    </tbody>
+</table>
 
-<div style="margin: 1em auto; text-align: center;">
-  <p>Deployment</p>
-  <img src="https://img.shields.io/badge/nginx-014532?logo=Nginx&logoColor=009639&">
-  <img src="https://img.shields.io/badge/Naver Cloud Platform-03C75A?logo=naver&logoColor=ffffff">
-</div>
+<hr>
 
-<div style="margin: 1em auto; text-align: center;">
-<p>Collaboration</p>
-   <img src="https://img.shields.io/badge/Github-181717?logo=Github&logoColor=ffffff">
-  <img src="https://img.shields.io/badge/Notion-000000?logo=Notion">
-   <img src="https://img.shields.io/badge/Figma-F24E1E?logo=Figma&logoColor=ffffff">
-   <img src="https://img.shields.io/badge/Slack-4A154B?logo=Slack&logoColor=ffffff">
-</div>
+## 기술 스택
+
+<table>
+    <thead>
+        <tr>
+            <th>category</th>
+            <th>stack</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <p align=center>Common</p>
+            </td>
+            <td>
+                <img src="https://img.shields.io/badge/WebRTC-333333?logo=webrtc">
+                <img src="https://img.shields.io/badge/Socket.io-010101?logo=Socket.io">
+                <img src="https://img.shields.io/badge/Jest-341f0e?logo=jest&logoColor=FF0000&">
+                <img src="https://img.shields.io/badge/Prettier-F7B93E?logo=prettier&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/ESLint-4B32C3?logo=Eslint">
+                <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/.ENV-ECD53F?logo=.ENV&logoColor=ffffff">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                  <p align=center>Frontend</p>
+            </td>
+            <td>
+                 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/Vite-646CFF?logo=Vite&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/React-61DAFB?logo=React&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/Sass-CC6699?logo=Sass&logoColor=ffffff">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p align=center>Backend</p>
+            </td>
+            <td>
+                <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/Node.js-114411?logo=node.js">
+                <img src="https://img.shields.io/badge/Express-17202C?logo=Express">
+                <img src="https://img.shields.io/badge/MongoDB-114411?logo=mongodb">
+                <img src="https://img.shields.io/badge/Mongoose-114411?logo=mongodb">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p align=center>CI/CD</p>
+            </td>
+            <td>
+                 <img src="https://img.shields.io/badge/GitHub Actions-000000?logo=github-actions">
+            </td>
+        </tr>
+                <tr>
+            <td>
+                <p align=center>Deployment</p>
+            </td>
+            <td>
+                <img src="https://img.shields.io/badge/nginx-014532?logo=Nginx&logoColor=009639&">
+                <img src="https://img.shields.io/badge/Naver Cloud Platform-03C75A?logo=naver&logoColor=ffffff">  
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p align=center>Collaboration</p>
+            </td>
+            <td>
+                <img src="https://img.shields.io/badge/Notion-000000?logo=Notion">
+                <img src="https://img.shields.io/badge/Figma-F24E1E?logo=Figma&logoColor=ffffff">
+                <img src="https://img.shields.io/badge/Slack-4A154B?logo=Slack&logoColor=ffffff">
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 ## 팀 소개
 
-### 왭^^
+#### 왭^^
 
 <div align=center>
     <img src="https://user-images.githubusercontent.com/89635107/204541553-3ea729a7-6b54-4e86-b7d3-7496e73ddf04.png" alt="Wab Logo" style="display: block; margin: 1em auto; height: 120px;">
