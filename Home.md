@@ -18,12 +18,12 @@
   &nbsp; | &nbsp;
   <a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014&t=eSUFpSn0pU3tpyjQ-0">기획서</a>
 </p>
-
+<!-- 
 <div align=center>
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2022%2Fweb27-Wabinar&count_bg=%231264A3&title_bg=%23323845&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-</div>
+</div> -->
 
-
+<hr>
 
 <h2>프로젝트 소개</h2>
 
@@ -41,7 +41,7 @@
 
 **Wabinar** 는 비대면 회의 환경에 기록이라는 요소를 넣음으로써 더 좋은 회의를 진행할 수 있을 것으로 기대해요.
 
-
+<br>
 
 ## 주요 기능
 
@@ -61,13 +61,9 @@
 - 각 워크스페이스의 고유 입장 코드로 워크스페이스에 참여할 수 있어요.
 - 워크스페이스에서 나가고 싶다면 탈퇴할 수 있어요.
 
-
-
-
-
 ## 데모 영상
 
-
+<br>
 
 ## 목표
 
@@ -77,6 +73,7 @@
 
 #### 🚩 목표3
 
+<br>
 
 ## 기술 왭로그
 
@@ -165,7 +162,7 @@
     </tbody>
 </table>
 
-<hr>
+<br>
 
 ## 기술 스택
 
