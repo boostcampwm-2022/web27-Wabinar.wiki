@@ -44,7 +44,7 @@
 <p><a href="https://saber-ash-4ab.notion.site/W2-fa0d8af4a67c46d08f0403867832ff00" target="_blank">WEEK 02</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/W3-e0c469f35e2a4c90894404f109911294" target="_blank">WEEK 03</a></p>
 <p><a href="https://saber-ash-4ab.notion.site/W4-c533bf090a454409a7218f6506e3b1d4" target="_blank">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-데모발표">WEEK 05</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/W5-6c6b6385a4e6453dbf7d27406c40d7ff">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-데모발표">WEEK 06</a></p>
 
 
@@ -63,7 +63,7 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-피어세션">WEEK 02</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-피어세션">WEEK 03</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-피어세션">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-피어세션">WEEK 05</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/week05-2f7c28d31f474dd0b73809f43e49f1af">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-피어세션">WEEK 06</a></p>
 
 
