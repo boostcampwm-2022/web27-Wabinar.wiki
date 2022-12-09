@@ -54,7 +54,7 @@
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/2주차-회고">WEEK 02</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/3주차-회고">WEEK 03</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/4주차-회고">WEEK 04</a></p>
-<p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/5주차-회고">WEEK 05</a></p>
+<p><a href="https://saber-ash-4ab.notion.site/Week-5-e6a2d45c7c214f1db4b8bcab33784a2e">WEEK 05</a></p>
 <p><a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki/6주차-회고">WEEK 06</a></p>
 
 
