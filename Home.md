@@ -7,166 +7,67 @@
 
 <h2 align=center style="text-align: center; font-size: 1.5em">💻 회의와 기록을 한번에 📝</h2>
 
+<br>
+
 <p align=center>
-  <a href="https://www.minari.shop">배포 서버</a>
-  &nbsp; | &nbsp;
+<a href="https://www.wabinar.live">https://www.wabinar.live</a>
+</p>
+
+<div align=center>
+
+<p><b>🤷 하나의 플랫폼에서 말하고 또 기록할 수 있으면 오가는 논의들이 더 잘 기록될 수 있지 않을까?</b></p>
+
+<p>
+비대면 화상 회의를 여러 차례 진행하면서 팀원들이 공통으로 느낀 문제점들이 있었어요.
+
+회의와 기록이 서로 다른 플랫폼에서 이루어지다보니 기록되지 못하고 휘발되는 이야기들이 많았어요.
+</p>
+
+<br>
+
+**회의가 끝나도 생각은 남아있을 수 있게**
+
+**Wabinar는 비대면 회의에 기록이라는 요소를 추가했어요.**
+
+</div>
+
+<br>
+<p align=center>
   <a href="https://saber-ash-4ab.notion.site/Wabinar-57f67053ef2c48ababd1da317c63e7a7">노션</a>
-  &nbsp; | &nbsp; 
-  <a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">위키</a>
   &nbsp; | &nbsp; 
   <a href="https://saber-ash-4ab.notion.site/f4e8ed8c594a4a8089404025a3692ca4?v=70e2fe5f08c94c998ea9c9846fc1aaaf">백로그</a>
   &nbsp; | &nbsp;
   <a href="https://www.figma.com/file/OxypldnsrmkTqX1LStgJPl/Wabinar?node-id=59%3A2014&t=eSUFpSn0pU3tpyjQ-0">기획서</a>
+  &nbsp; | &nbsp; 
+  <a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">위키</a>
 </p>
 
 <div align=center>
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2022%2Fweb27-Wabinar&count_bg=%231264A3&title_bg=%23323845&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
 </div>
 
-<hr>
-
-<h2>프로젝트 소개</h2>
-
-비대면 화상 회의를 여러 차례 진행하면서 팀원들이 공통으로 느낀 문제점들이 있었어요.
-
-<br>
-
-> 💡 **하나의 플랫폼에서 말하고 또 기록할 수 있으면 편리하지 않을까**
-
-> 💡 **공유보드를 제공해서 오가는 이야기들을 기록하도록 유도할 수 있지 않을까**
-
-> 💡 **텍스트 기반 발제로 비디오/보이스 기반 소통의 진입장벽을 조금은 허물 수 있지 않을까**
-
-<br>
-
-**Wabinar** 는 비대면 회의 환경에 기록이라는 요소를 넣음으로써 더 좋은 회의를 진행할 수 있을 것으로 기대해요.
-
-<br>
-
 ## 주요 기능
 
-#### 🤗 실시간으로 회의록 공동 편집하기
+### 🧑‍🤝‍🧑 워크스페이스
 
-- 회의록을 생성할 수 있어요.
-- 워크스페이스 멤버들과 실시간으로 회의록을 함께 작성할 수 있어요.
+> 원하는 사람들과 워크스페이스를 만들어 **회의**하고 **회의 기록을 관리**할 수 있습니다.
+> 
 
-#### 🤗 화상회의하기
+### 🎥 화상 회의
 
-- 멀리 떨어져 있어도 얼굴을 마주보며 회의할 수 있어요.
-- 워크스페이스마다 화상 회의 공간이 하나씩 주어져요.
+> 워크스페이스 멤버들과 **화상 회의**를 진행할 수 있습니다.
+> 
 
-#### 🤗 함께 회의하고 싶은 사람들과 워크스페이스 만들기
+### ✍️ 실시간 공유 회의록
 
-- 워크스페이스를 생성할 수 있어요.
-- 각 워크스페이스의 고유 입장 코드로 워크스페이스에 참여할 수 있어요.
-- 워크스페이스에서 나가고 싶다면 탈퇴할 수 있어요.
+> 워크스페이스 멤버들과 회의록을 **실시간 공동 편집**할 수 있습니다.
+>
 
-<br>
+(데모 영상 추가 예정) 
 
-## 데모 영상
+<br />
 
-<br>
-
-## 목표
-
-#### 🚩 목표1
-
-#### 🚩 목표2
-
-#### 🚩 목표3
-
-<br>
-
-## 기술 왭로그
-
-<table>
-    <thead>
-        <tr>
-            <th>왭로그</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/Compound-Pattern-69bacacc37db4556bcc20ed6d402b2c8">
-                    🧩 Compound Pattern을 활용한 모달 리팩토링    
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/vite-dotenv-92787c3ad82c464d974071170a39368d">
-                    🗑 vite와 dotenv를 같이 쓰지 못한 이유   
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/CI-ded8933054074637bfd29a3e16c953bc">🏏 CI가 통과했는데도 메인 브랜치에서 빌드가 실패한 이유</a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/pm2-serve-8caaf867461f47beadfb985a634448d5">
-                    🐖 pm2 serve 실행시 로그 때문에 권한 오류가 났던 이슈
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/nginx-371713a17f8949cc8c2ad0c9bc2ae906">
-                    👒 nginx 도입 배경과 적용
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/CRDT-a7e71a3db5bb414c9735dc50dbbc6d27">
-                    🧐 CRDT... 널 알고 싶어 - CRDT 적용기 (1)  
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/CRDT-58820c6b2d2140e3b4348badbff489f2">
-                    ✨ CRDT. 너 왜비나랑 만나볼래? - CRDT 적용기 (2)    
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/WebRTC-a9fc35c3160f4939874bc0d710f4e98e">
-                    📡 WebRTC 기본 개념 정리   
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/onKeyDown-feat-894317ba0fe04df5bed088e25fd8f569">
-                    🪡 한글 onKeyDown 이벤트 처리하기 (feat. 질문 블럭)  
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <a href="https://saber-ash-4ab.notion.site/Component-memoization-feat-context-a4a73e27d15343e6b518a77c0c9d92b3">
-                    😵 네?? Component를 memoization해도 리렌더링이 발생한다구요..?? 💦 (feat. context)    
-                </a>
-            </td>
-        </tr>
-        <!-- <tr>
-            <td>
-                <a href="">
-                    ss    
-                </a>
-            </td>
-        </tr> -->
-    </tbody>
-</table>
-
-<br>
-
-## 기술 스택
+## 기술 스택 (큐 아님)
 
 <table>
     <thead>
@@ -243,12 +144,17 @@
     </tbody>
 </table>
 
+<img src="https://user-images.githubusercontent.com/65100540/207056909-bbd7bb03-7397-4ac9-a605-03d4054736f3.png" width="500"/>
+
+
+<br>
+
 ## 팀 소개
 
-#### 왭^^
+### 왭^^
 
 <div align=center>
-    <img src="https://user-images.githubusercontent.com/89635107/204541553-3ea729a7-6b54-4e86-b7d3-7496e73ddf04.png" alt="Wab Logo" style="display: block; margin: 1em auto; height: 120px;">
+    <img width="100" src="https://user-images.githubusercontent.com/89635107/204541553-3ea729a7-6b54-4e86-b7d3-7496e73ddf04.png" alt="Wab Logo" style="display: block; margin: 1em auto;">
 </div>
 
 저희는 **`왭^^`** 이에요.
