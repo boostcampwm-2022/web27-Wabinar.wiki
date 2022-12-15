@@ -65,7 +65,7 @@
 
 > 워크스페이스 멤버들과 회의록을 **실시간 공동 편집**할 수 있습니다.
 
-<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=500 />
+<img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=500 />
 
 > **여러가지 블럭**들을 사용할 수 있습니다.
 
@@ -218,22 +218,22 @@
     </thead>
     <tbody>
         <tr>
-            <td><img width="150" height="150" src="https://avatars.githubusercontent.com/u/63814960?v=4" /> </td>
-            <td><img width="150" height="150" src="https://user-images.githubusercontent.com/65100540/200451888-3c0bde8c-48d0-493b-aabd-58155aa1f7a6.jpg" /></td>
-            <td><img width="150" height="150" src="https://user-images.githubusercontent.com/63364990/200451372-9a7e7eef-a2f7-45b7-b572-803053e56329.jpeg" /></td>
-            <td><img width="150" height="150" src="https://user-images.githubusercontent.com/89635107/200794102-63897e78-0fe8-40cc-b1c8-5492a6eae5ea.jpg" /></td>
+            <td><img width="200" height="200" src="https://avatars.githubusercontent.com/u/63814960?v=4" /> </td>
+            <td><img width="200" height="200" src="https://user-images.githubusercontent.com/65100540/200451888-3c0bde8c-48d0-493b-aabd-58155aa1f7a6.jpg" /></td>
+            <td><img width="200" height="200" src="https://user-images.githubusercontent.com/63364990/200451372-9a7e7eef-a2f7-45b7-b572-803053e56329.jpeg" /></td>
+            <td><img width="200" height="200" src="https://user-images.githubusercontent.com/89635107/200794102-63897e78-0fe8-40cc-b1c8-5492a6eae5ea.jpg" /></td>
         </tr>
         <tr>
             <td>퇴근도 좋지만..^^</td>
-            <td>원희님 천재아니에요?</td>
+            <td>v2 만들거죠?</td>
             <td>🫵</td>
             <td>늦는 사람이 있네요..^^</td>
         </tr>
         <tr>
-            <td >퇴근도 좋지만..^^</td>
-            <td>문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기<br/>웃음가득한 팀 만들기</td>
-            <td>사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
-            <td>다른 사람들과 협업하기에 좋은 사람이 되는 것</td>
+            <td width="200">협업을 통해 뭔가를 완성하기<br/>과정에서 배운 것들 공유하기<br/>커뮤니케이션 하기</td>
+            <td width="200">문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기<br/>웃음가득한 팀 만들기</td>
+            <td width="200">사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
+            <td width="200">다른 사람들과 협업하기에 좋은 사람 되기</td>
         </tr>
     </tbody>
 </table>
