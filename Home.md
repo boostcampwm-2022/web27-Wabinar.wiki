@@ -67,10 +67,10 @@
 <table align=center>
 <tr>
   <td>
-<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=400 />
+<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=380 />
   </td>
   <td>
- <img src="https://user-images.githubusercontent.com/65100540/207755392-7a929720-80cf-4160-9f3e-5bc71e463750.gif" width=400 />
+ <img src="https://user-images.githubusercontent.com/65100540/207755392-7a929720-80cf-4160-9f3e-5bc71e463750.gif" width=380 />
   </td>
 </tr>
 <tr>
@@ -92,10 +92,10 @@
 <table align=center>
 <tr>
   <td>
-<img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=400 />
+<img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=380 />
   </td>
   <td>
-  <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=400 />
+  <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=380 />
   </td>
 </tr>
 <tr>
@@ -109,10 +109,10 @@
 
 <tr>
   <td>
-    <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=400 />
+    <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=380 />
   </td>
   <td>
-    <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=400 />
+    <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=380 />
   </td>
 </tr>
 
@@ -220,7 +220,7 @@
 
 **`왜`** 를 잘 아는 **`웹`** 개발자가 되자는 의미예요.
 
-<table align=center>
+<table>
     <thead>
         <tr >
             <th style="text-align:center;" >김세영</th>
@@ -243,10 +243,10 @@
             <td>늦는 사람이 있네요..^^</td>
         </tr>
         <tr>
-            <td width="200">협업을 통해 뭔가를 완성하기<br/>과정에서 배운 것들 공유하기<br/>커뮤니케이션 잘 하는 팀원 되기</td>
-            <td width="200">문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기<br/>웃음가득한 팀 만들기</td>
-            <td width="200">사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
-            <td width="200">다른 사람들과 협업하기에 좋은 사람 되기</td>
+            <td width="165">협업을 즐기면서 결과물 완성하기<br/>커뮤니케이션, 지식 공유 열심히 하기<br/>
+            <td width="165">문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기, 공유하기<br/>웃음가득한 팀 만들기</td>
+            <td width="165">사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
+            <td width="165">다른 사람들과 협업하기에 좋은 사람 되기</td>
         </tr>
     </tbody>
 </table>
