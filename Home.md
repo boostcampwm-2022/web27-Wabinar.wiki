@@ -44,6 +44,12 @@
   <a href="https://github.com/boostcampwm-2022/web27-Wabinar/wiki">위키</a>
 </p>
 
+<p align=center>
+  <a href="https://www.youtube.com/watch?v=dAA2TPJojxs">데모</a>
+  &nbsp; | &nbsp; 
+  <a href="https://www.youtube.com/watch?v=Tasa4bbhuPU">최종 발표</a>
+</p>
+
 <div align=center>
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2022%2Fweb27-Wabinar&count_bg=%231264A3&title_bg=%23323845&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
 </div>
@@ -61,10 +67,10 @@
 <table align=center>
 <tr>
   <td>
-<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=350 />
+<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=400 />
   </td>
   <td>
- <img src="https://user-images.githubusercontent.com/65100540/207755392-7a929720-80cf-4160-9f3e-5bc71e463750.gif" width=350 />
+ <img src="https://user-images.githubusercontent.com/65100540/207755392-7a929720-80cf-4160-9f3e-5bc71e463750.gif" width=400 />
   </td>
 </tr>
 <tr>
@@ -86,10 +92,10 @@
 <table align=center>
 <tr>
   <td>
-<img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=350 />
+<img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=400 />
   </td>
   <td>
-  <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=350 />
+  <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=400 />
   </td>
 </tr>
 <tr>
@@ -103,10 +109,10 @@
 
 <tr>
   <td>
-    <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=350 />
+    <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=400 />
   </td>
   <td>
-    <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=350 />
+    <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=400 />
   </td>
 </tr>
 
