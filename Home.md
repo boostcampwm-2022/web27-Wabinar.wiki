@@ -21,6 +21,7 @@
 비대면 화상 회의를 여러 차례 진행하면서 팀원들이 공통으로 느낀 문제점들이 있었어요.
 
 회의와 기록이 서로 다른 플랫폼에서 이루어지다보니 기록되지 못하고 휘발되는 이야기들이 많았어요.
+
 </p>
 
 <br>
@@ -52,56 +53,27 @@
 
 > 원하는 사람들과 워크스페이스를 만들어 **회의**하고 **회의 기록을 관리**할 수 있습니다.
 
-
-![Dec-14-2022 15-12-13](https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif)
+<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=500 />
 
 ### 🎥 화상 회의
 
 > 워크스페이스 멤버들과 **화상 회의**를 진행할 수 있습니다.
 
- 
+<img src="https://user-images.githubusercontent.com/65100540/207755392-7a929720-80cf-4160-9f3e-5bc71e463750.gif" width=500 />
 
 ### ✍️ 실시간 공유 회의록
 
 > 워크스페이스 멤버들과 회의록을 **실시간 공동 편집**할 수 있습니다.
 
+<img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=500 />
 
-> 여러가지 **기능 블럭**들을 사용할 수 있습니다.
-
-<table>
-  <tbody>
-    <tr>
-      <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500>
-      </td>
-      <td>
-        텍스트 블럭
-      </td>
-    <tr>
-    <tr>
-      <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=500>
-      </td>
-      <td>
-        질문 블럭
-      </td>
-    <tr>
-    <tr>
-      <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500>
-      </td>
-      <td>
-        투표 블럭
-      </td>
-    <tr>
-  </tbody>
-</table>
+> **여러가지 블럭**들을 사용할 수 있습니다.
 
 <table>
   <tbody>
     <tr>
       <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500>
+        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500 />
       </td>
     <tr>
     <tr>
@@ -112,11 +84,41 @@
   </tbody>
 </table>
 
-(데모 영상 추가 예정) 
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=500 />
+      </td>
+    <tr>
+    <tr>
+      <td>
+        <p align=center>질문 블럭</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>
+       <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500 />
+      </td>
+    <tr>
+    <tr>
+      <td>
+        <p align=center>투표 블럭</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <br />
 
-## 기술 스택 (큐 아님)
+## 기술 스택
+
+<img src="https://user-images.githubusercontent.com/65100540/207056909-bbd7bb03-7397-4ac9-a605-03d4054736f3.png" width="500"/>
 
 <table>
     <thead>
@@ -193,14 +195,9 @@
     </tbody>
 </table>
 
-<img src="https://user-images.githubusercontent.com/65100540/207056909-bbd7bb03-7397-4ac9-a605-03d4054736f3.png" width="500"/>
-
-
 <br>
 
-## 팀 소개
-
-### 왭^^
+## 왭^^ 소개
 
 <div align=center>
     <img width="100" src="https://user-images.githubusercontent.com/89635107/204541553-3ea729a7-6b54-4e86-b7d3-7496e73ddf04.png" alt="Wab Logo" style="display: block; margin: 1em auto;">
@@ -231,6 +228,12 @@
             <td>원희님 천재아니에요?</td>
             <td>🫵</td>
             <td>늦는 사람이 있네요..^^</td>
+        </tr>
+        <tr>
+            <td >퇴근도 좋지만..^^</td>
+            <td>문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기<br/>웃음가득한 팀 만들기</td>
+            <td>사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
+            <td>다른 사람들과 협업하기에 좋은 사람이 되는 것</td>
         </tr>
     </tbody>
 </table>
