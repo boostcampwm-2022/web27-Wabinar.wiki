@@ -65,7 +65,7 @@
 
 > 워크스페이스 멤버들과 **화상 회의**를 진행할 수 있어요.
 
-<table>
+<table align=center>
 <tr>
   <td>
 <img src="https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif" width=350 />
