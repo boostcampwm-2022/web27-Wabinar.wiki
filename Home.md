@@ -13,13 +13,6 @@
 <a href="https://www.wabinar.live">https://www.wabinar.live</a>
 </p>
 
-<p align=center>
-  <img align=center width=30 src="https://user-images.githubusercontent.com/63814960/207758596-5e63cefd-96f6-4827-91d9-1654cf01c95e.png">
-  <a href="https://www.youtube.com/watch?v=dAA2TPJojxs">데모</a>
-  &nbsp; | &nbsp; 
-  <a href="https://www.youtube.com/watch?v=Tasa4bbhuPU">최종 발표</a>
-</p>
-
 <div align=center>
 
 <p><b>🤷 하나의 플랫폼에서 말하고 또 기록할 수 있으면 오가는 논의들이 더 잘 기록될 수 있지 않을까?</b></p>
@@ -82,10 +75,7 @@
     <p align=center>화상 회의 기능</p>
   </td>
 </tr>
-
 </table>
-
-
 
 ### ✍️ 실시간 공유 회의록
 
@@ -93,7 +83,7 @@
 >
 > 회의록 에디터에서 **여러가지 블럭**들을 사용할 수 있어요.
 
-<table>
+<table align=center>
 <tr>
   <td>
 <img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=350 />
