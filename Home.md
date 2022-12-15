@@ -231,10 +231,10 @@
     </thead>
     <tbody>
         <tr>
-            <td><img width="200"  src="https://avatars.githubusercontent.com/u/63814960?v=4" /> </td>
-            <td><img width="200"  src="https://user-images.githubusercontent.com/65100540/200451888-3c0bde8c-48d0-493b-aabd-58155aa1f7a6.jpg" /></td>
-            <td><img width="200" src="https://user-images.githubusercontent.com/63364990/200451372-9a7e7eef-a2f7-45b7-b572-803053e56329.jpeg" /></td>
-            <td><img width="200" src="https://user-images.githubusercontent.com/89635107/200794102-63897e78-0fe8-40cc-b1c8-5492a6eae5ea.jpg" /></td>
+            <td><img width="165" src="https://avatars.githubusercontent.com/u/63814960?v=4" /> </td>
+            <td><img width="165" src="https://user-images.githubusercontent.com/65100540/200451888-3c0bde8c-48d0-493b-aabd-58155aa1f7a6.jpg" /></td>
+            <td><img width="165" src="https://user-images.githubusercontent.com/63364990/200451372-9a7e7eef-a2f7-45b7-b572-803053e56329.jpeg" /></td>
+            <td><img width="165" src="https://user-images.githubusercontent.com/89635107/200794102-63897e78-0fe8-40cc-b1c8-5492a6eae5ea.jpg" /></td>
         </tr>
         <tr>
             <td>퇴근도 좋지만..^^</td>
