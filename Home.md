@@ -75,6 +75,8 @@
 
 <img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=500 />
 
+
+### 📑 에디터
 > **여러가지 블럭**들을 사용할 수 있습니다.
 
 > **텍스트 블럭**
@@ -89,50 +91,6 @@
 
 <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500 />
 
-<table>
-  <tbody>
-    <tr>
-      <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500 />
-      </td>
-    <tr>
-    <tr>
-      <td>
-        <p align=center>텍스트 블럭</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<table>
-  <tbody>
-    <tr>
-      <td>
-        <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=500 />
-      </td>
-    <tr>
-    <tr>
-      <td>
-        <p align=center>질문 블럭</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<table>
-  <tbody>
-    <tr>
-      <td>
-       <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500 />
-      </td>
-    <tr>
-    <tr>
-      <td>
-        <p align=center>투표 블럭</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
 
 <br />
 
