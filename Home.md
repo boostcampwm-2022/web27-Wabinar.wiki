@@ -51,17 +51,51 @@
 ### 🧑‍🤝‍🧑 워크스페이스
 
 > 원하는 사람들과 워크스페이스를 만들어 **회의**하고 **회의 기록을 관리**할 수 있습니다.
-> 
+
+
+![Dec-14-2022 15-12-13](https://user-images.githubusercontent.com/65100540/207751155-288bc23a-4138-4252-b158-fd3578f29be7.gif)
 
 ### 🎥 화상 회의
 
 > 워크스페이스 멤버들과 **화상 회의**를 진행할 수 있습니다.
-> 
+
+ 
 
 ### ✍️ 실시간 공유 회의록
 
 > 워크스페이스 멤버들과 회의록을 **실시간 공동 편집**할 수 있습니다.
->
+
+
+> 여러가지 **기능 블럭**들을 사용할 수 있습니다.
+
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500>
+      </td>
+      <td>
+        텍스트 블럭
+      </td>
+    <tr>
+    <tr>
+      <td>
+        <img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=500>
+      </td>
+      <td>
+        질문 블럭
+      </td>
+    <tr>
+    <tr>
+      <td>
+        <img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500>
+      </td>
+      <td>
+        투표 블럭
+      </td>
+    <tr>
+  </tbody>
+</table>
 
 (데모 영상 추가 예정) 
 
