@@ -97,6 +97,21 @@
   </tbody>
 </table>
 
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500>
+      </td>
+    <tr>
+    <tr>
+      <td>
+        <p align=center>텍스트 블럭</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 (데모 영상 추가 예정) 
 
 <br />
