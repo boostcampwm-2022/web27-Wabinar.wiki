@@ -13,6 +13,13 @@
 <a href="https://www.wabinar.live">https://www.wabinar.live</a>
 </p>
 
+<p align=center>
+  <img align=center width=30 src="https://user-images.githubusercontent.com/63814960/207758596-5e63cefd-96f6-4827-91d9-1654cf01c95e.png">
+  <a href="https://www.youtube.com/watch?v=dAA2TPJojxs">데모</a>
+  &nbsp; | &nbsp; 
+  <a href="https://www.youtube.com/watch?v=Tasa4bbhuPU">최종 발표</a>
+</p>
+
 <div align=center>
 
 <p><b>🤷 하나의 플랫폼에서 말하고 또 기록할 수 있으면 오가는 논의들이 더 잘 기록될 수 있지 않을까?</b></p>
@@ -33,6 +40,7 @@
 </div>
 
 <br>
+
 <p align=center>
   <a href="https://saber-ash-4ab.notion.site/Wabinar-57f67053ef2c48ababd1da317c63e7a7">노션</a>
   &nbsp; | &nbsp; 
@@ -68,6 +76,18 @@
 <img src="https://user-images.githubusercontent.com/65100540/207757480-972d2c7c-beaa-4cc4-89d0-7b2fc09ea7df.gif" width=500 />
 
 > **여러가지 블럭**들을 사용할 수 있습니다.
+
+> **텍스트 블럭**
+
+<img src="https://user-images.githubusercontent.com/65100540/207752111-071f1502-1b33-4d71-802f-8bf0c38c1b57.gif" width=500 />
+
+> **질문 블럭**
+
+<img src="https://user-images.githubusercontent.com/65100540/207753449-87abbc72-e7bb-491a-be3f-80ed0fc7a014.gif" width=500 />
+
+> **투표 블럭**
+
+<img src="https://user-images.githubusercontent.com/65100540/207753490-30abfc59-3107-4444-ade9-825138ece00b.gif" width=500 />
 
 <table>
   <tbody>
@@ -197,6 +217,10 @@
 
 <br>
 
+## 기술적인 도전
+
+<br>
+
 ## 왭^^ 소개
 
 <div align=center>
@@ -230,7 +254,7 @@
             <td>늦는 사람이 있네요..^^</td>
         </tr>
         <tr>
-            <td width="200">협업을 통해 뭔가를 완성하기<br/>과정에서 배운 것들 공유하기<br/>커뮤니케이션 하기</td>
+            <td width="200">협업을 통해 뭔가를 완성하기<br/>과정에서 배운 것들 공유하기<br/>커뮤니케이션 잘 하는 팀원 되기</td>
             <td width="200">문제가 생겼을 때 겁먹지 않고 충분히 시도 후 트러블 슈팅 과정 잘 기록하기<br/>웃음가득한 팀 만들기</td>
             <td width="200">사소한거라도 궁금해하기<br/>PR 리뷰 자세히 들여다보기</td>
             <td width="200">다른 사람들과 협업하기에 좋은 사람 되기</td>
